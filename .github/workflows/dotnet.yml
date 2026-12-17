@@ -36,13 +36,13 @@ jobs:
         fetch-depth: 0
       
     - name: Calculate Semantic Version
-      uses: mathieudutour/github-tag-action@v6.2
+      uses: mathieudutour/github-tag-action@v7
       id: version
       with:
         tag_prefix: "v"
         default_bump: patch
         release_branches: main
-        pre_release_branches: ""
+        pre_release_branches: "joirwi/.*"
         dry_run: true
         github_token: ${{ secrets.GITHUB_TOKEN }}
       
